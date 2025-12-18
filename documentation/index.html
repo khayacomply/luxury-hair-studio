@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luxury Hair Studio – Documentation</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Poppins:wght@600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --violet: #6A0DAD;
+      --pink: #FF69B4;
+      --dark: #000;
+      --light: #fff;
+    }
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: var(--dark);
+      color: var(--light);
+      line-height: 1.7;
+    }
+    .header {
+      background: linear-gradient(135deg, var(--violet), var(--pink));
+      padding: 2rem 0;
+      margin-bottom: 2rem;
+    }
+    .header h1 {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 600;
+      font-size: 2.5rem;
+    }
+    .card {
+      background: #111;
+      border: 1px solid #333;
+      border-radius: 12px;
+      margin-bottom: 1.5rem;
+    }
+    .card h3 {
+      color: var(--pink);
+      margin-bottom: 1rem;
+    }
+    code {
+      background: #222;
+      color: var(--pink);
+      padding: 0.2rem 0.4rem;
+      border-radius: 4px;
+      font-size: 0.95rem;
+    }
+    .btn-primary {
+      background: var(--violet);
+      border-color: var(--violet);
+    }
+    .btn-primary:hover {
+      background: var(--pink) !important;
+      color: var(--dark) !important;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <div class="header text-center text-white">
+    <div class="container">
+      <h1>Luxury Hair Studio</h1>
+      <p class="lead">HTML Template – Documentation</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="alert alert-info" style="background: rgba(106,13,173,0.15); border-color: #6A0DAD; color: #FF69B4;">
+      <strong>Thank you for purchasing!</strong> This template is ready to customize. Follow the steps below to make it your own.
+    </div>
+
+    <!-- FILE STRUCTURE -->
+    <div class="card p-4">
+      <h3>📁 File Structure</h3>
+      <pre style="color:#ccc; background:#0a0a0a; padding:1rem; border-radius:8px;">
+luxury-hair-studio/
+├── index.html
+├── services.html
+├── shop.html
+├── contact.html
+├── terms.html
+├── privacy.html
+├── 404.html
+├── css/
+│   ├── style.css
+│   └── aos.css
+├── js/
+│   ├── main.js
+│   └── aos.js
+├── images/
+│   ├── logo.webp
+│   ├── gallery1.webp ... gallery8.webp
+│   ├── stylist1.webp
+│   ├── hero.jpg
+│   ├── contact-hero-banner.jpg
+│   ├── terms-hero.jpg
+│   ├── privacy-hero.jpg
+│   ├── 404.jpg
+│   ├── whatsapp.png
+│   └── tiktok.png
+└── documentation/
+    └── index.html ← (you are here)
+      </pre>
+    </div>
+
+    <!-- HOW TO EDIT CONTACT INFO -->
+    <div class="card p-4">
+      <h3>📞 Edit Contact Information</h3>
+      <p>All contact details are centralized in one file:</p>
+      <p><strong>File:</strong> <code>js/main.js</code></p>
+      <p>Open <code>main.js</code> and update this line:</p>
+      <pre style="color:#ccc; background:#0a0a0a; padding:1rem; border-radius:8px;">const WHATSAPP_NUMBER = '+1234567890'; // ← Replace with your number</pre>
+      <p>Also update your email and phone in:</p>
+      <ul>
+        <li><code>contact.html</code> (WhatsApp link & text)</li>
+        <li>Footer sections in all pages (phone, email, social links)</li>
+      </ul>
+    </div>
+
+    <!-- HOW TO UPDATE IMAGES -->
+    <div class="card p-4">
+      <h3>🖼️ Replace Images</h3>
+      <p>All images are in the <code>/images</code> folder. Replace them with your own files using the **same filenames**:</p>
+      <ul>
+        <li><code>logo.webp</code> – Your studio logo</li>
+        <li><code>gallery1.webp</code> to <code>gallery8.webp</code> – Portfolio work</li>
+        <li><code>stylist1.webp</code>, <code>hero.jpg</code>, <code>stylist-woman.webp</code></li>
+        <li>Hero images: <code>contact-hero-banner.jpg</code>, <code>terms-hero.jpg</code>, etc.</li>
+        <li><code>404.jpg</code> – Custom 404 background</li>
+        <li><code>whatsapp.png</code>, <code>tiktok.png</code> – Social icons</li>
+      </ul>
+      <p>✅ <strong>Tip:</strong> Use <code>.webp</code> for best performance.</p>
+    </div>
+
+    <!-- CONTACT FORM SETUP -->
+    <div class="card p-4">
+      <h3>✉️ Contact Form Setup</h3>
+      <p>This template uses a <strong>static HTML form</strong>. To receive messages, connect it to a form backend like:</p>
+      <ul>
+        <li><a href="https://formspree.io/" target="_blank" class="text-pink">Formspree</a></li>
+        <li><a href="https://www.emailjs.com/" target="_blank" class="text-pink">EmailJS</a></li>
+      </ul>
+      <p><strong>Steps for Formspree:</strong></p>
+      <ol>
+        <li>Sign up at <a href="https://formspree.io/" class="text-pink">formspree.io</a></li>
+        <li>Replace your form tag with: <br><code>&lt;form action="https://formspree.io/f/YOUR-FORM-ID" method="POST"&gt;</code></li>
+      </ol>
+    </div>
+
+    <!-- AOS ANIMATIONS -->
+    <div class="card p-4">
+      <h3>💫 AOS Scroll Animations</h3>
+      <p>This template includes <strong>local copies</strong> of AOS (Animate On Scroll):</p>
+      <ul>
+        <li><code>css/aos.css</code></li>
+        <li><code>js/aos.js</code></li>
+      </ul>
+      <p>Animations are applied via <code>data-aos</code> attributes (e.g., <code>data-aos="fade-up"</code>) on pages like <code>index.html</code> and <code>services.html</code>.</p>
+      <p>✅ <strong>No internet required</strong> – fully offline-compatible.</p>
+      <p>ℹ️ Note: Static pages (<code>terms.html</code>, <code>privacy.html</code>, <code>404.html</code>) do <strong>not</strong> load AOS to keep them lightweight.</p>
+    </div>
+
+    <!-- FONTS & ASSETS -->
+    <div class="card p-4">
+      <h3>🎨 Fonts & Assets</h3>
+      <p><strong>Google Fonts (free for commercial use):</strong></p>
+      <ul>
+        <li><strong>Great Vibes</strong> – Hero taglines</li>
+        <li><strong>Montserat</strong> – Body text</li>
+        <li><strong>Poppins</strong> – Buttons</li>
+        <li><strong>Playlist Script</strong> – Logo/title accents</li>
+      </ul>
+      <p><strong>Icons:</strong> Bootstrap Icons + inline SVGs (Instagram, Facebook)</p>
+      <p><strong>Images:</strong> Demo images are placeholders. Replace with your own or use royalty-free sites like Unsplash, Pexels, or Pixabay.</p>
+    </div>
+
+    <!-- BROWSER COMPATIBILITY -->
+    <div class="card p-4">
+      <h3>🌐 Browser Support</h3>
+      <p>This template is tested and works on:</p>
+      <ul>
+        <li>Chrome (Windows, Mac, Android)</li>
+        <li>Firefox</li>
+        <li>Safari (macOS & iOS)</li>
+        <li>Edge</li>
+      </ul>
+      <p>✅ Fully responsive – works on mobile, tablet, and desktop.</p>
+    </div>
+
+    <!-- SUPPORT -->
+    <div class="card p-4">
+      <h3>📬 Need Help?</h3>
+      <p>This is a <strong>static HTML template</strong>. For customization support, please contact your developer or refer to HTML/CSS documentation.</p>
+      <p>✨ <em>Thank you for choosing Luxury Hair Studio!</em></p>
+    </div>
+
+    <div class="text-center py-4 text-light opacity-75">
+      &copy; 2025 Luxury Hair Studio Template. All rights reserved.
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

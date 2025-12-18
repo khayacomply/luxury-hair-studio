@@ -1,0 +1,13 @@
+LUXURY HAIR STUDIO – CHANGELOG
+===============================
+
+v1.0.0 – December 18, 2025
+---------------------------
+- Initial release
+- Fully responsive HTML template
+- Includes: Home, Services, Shop, Contact, Terms, Privacy, 404
+- Local AOS animations (no CDN)
+- WhatsApp floating button with popup
+- Custom lightbox gallery with "X" close button
+- Sanitized for marketplace (no personal/contact info)
+- Documentation included
